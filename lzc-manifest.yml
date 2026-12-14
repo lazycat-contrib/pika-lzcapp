@@ -8,9 +8,9 @@ application:
       backend: http://pika:8080/
 services:
   pika:
-    # upstream: docker.io/dushixiang/pika:0.2.8
+    # upstream: docker.io/dushixiang/pika:0.3.0
     # 镜像地址由 GitHub Action 按上游最新版本改写（镜像模式）
-    image: docker.1ms.run/dushixiang/pika:0.2.8
+    image: docker.1ms.run/dushixiang/pika:0.3.0
     # 上游镜像默认 root 运行，数据目录由平台建好归属一致，直接可写
     # 首次启动把打包内置的默认配置种到持久数据目录（生成随机 JWT 密钥），
     # 之后每次启动都从持久副本刷新 /app/config.yaml（用户改配置后重启即生效）

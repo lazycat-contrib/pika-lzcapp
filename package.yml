@@ -1,5 +1,5 @@
 package: community.lazycat.app.pika
-version: 0.2.8
+version: 0.3.0
 name: Pika 探针监控
 description: "轻量级探针监控系统：多台服务器实时性能指标（CPU/内存/磁盘/网络/GPU/温度）、服务拨测（HTTP/TCP/Ping/证书到期）、防篡改保护与安全审计，Go + VictoriaMetrics + SQLite。"
 min_os_version: "1.5.0"
